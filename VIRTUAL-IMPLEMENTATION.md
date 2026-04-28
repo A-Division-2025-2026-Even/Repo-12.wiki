@@ -1,7 +1,6 @@
 ##  6.1 2D Sketches of All parts
 # OUTER BIN
 <img width="2628" height="3665" alt="WhatsApp Image 2026-04-28 at 1 38 51 PM" src="https://github.com/user-attachments/assets/235eefd3-e891-48c7-bd54-b594d957ee6a" />
-
 # INNER BIN
 <img width="2457" height="3442" alt="WhatsApp Image 2026-04-28 at 1 38 51 PM (1)" src="https://github.com/user-attachments/assets/bb9112f3-6443-4680-8370-e02cd7d580c4" />
 # RIM AND FLAP
@@ -12,10 +11,11 @@
 
 
 ## 6.2 3D Modelling
+# 6.2.1 3D parts
 
 
 
-# 6.2.13D assemblies
+# 6.2.2 3D assemblies
 
 
 
