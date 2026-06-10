@@ -1,5 +1,5 @@
 # 7.1 MOTOR SIZING CALCULATIONS
-## ROTATING BIN MOTOR CALCULATIONS:
+## 7.1.1 ROTATING BIN MOTOR CALCULATIONS:
 * Mass of the hexagon base plate = 1.19 * 57.6 = 68.544 gms
 * Mass of the outer hexagon walls = 1.19 * 160 = 190.4 gms
 * Mass of the nylon central core = 1.15 * 131.3 = 151 gms
